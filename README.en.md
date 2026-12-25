@@ -584,10 +584,6 @@ At first, make only the overall table of contents and the first lesson, and proc
 
 ---
 
-*End of v2. Candidates for future additions: recommended learning paths by field (in what order to learn), hands-on evaluations of each item (impressions from actually using them), and further discovery of personal Japanese-language materials.*
-
----
-
 ## Revision history
 
 - v2: 2026-11-01. The main URLs were confirmed to exist on the same day (Kyoto University OCW was under maintenance that day).
