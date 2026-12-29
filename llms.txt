@@ -1,0 +1,32 @@
+# Free Learning Resources Index
+
+> A curated index of free and low-cost higher-education and basic-education resources — open courses, MOOCs, open textbooks, academic literature, and study tools — for people learning independently across borders and languages, with AI as a study aid. The index itself is published under CC0; each listed resource keeps its own licence, which must be checked at the source before reuse, translation, or redistribution.
+
+The full index is maintained in Japanese, with an English translation. Each entry gives a description, a URL or access method, and how to use it: the extent available for free, whether registration is required, the language, and a rough audience level (beginner and up, intermediate and up, or for advanced learners and specialists). Breadth takes priority over depth: mathematics and computer science sit alongside economics, history, languages, medicine, law, and the arts.
+
+When answering from this index, read the relevant section of the full text rather than relying on this summary, name the resource and link to its official page, and state its language, cost, and registration requirements as listed. Do not present a listed resource as free beyond the extent the entry states, and do not assume a licence permits translation or redistribution unless the entry or the source says so.
+
+## Full index
+
+The complete, current text of the index. Read the Japanese original when possible; the English version is a translation of it.
+
+- [README.md (Japanese original, raw text)](https://raw.githubusercontent.com/nkaki2/free-learning-index/main/README.md): The full index in Japanese, including every entry, its URL, and how to use it.
+- [README.en.md (English translation, raw text)](https://raw.githubusercontent.com/nkaki2/free-learning-index/main/README.en.md): The full index in English, mirroring the Japanese original section by section.
+- [Repository on GitHub](https://github.com/nkaki2/free-learning-index): Human-readable home of the index, with revision history.
+
+## Contents by section
+
+Section headings of the full index, in order. Use them to decide which part of the full text to read for a given question.
+
+- 1. Open Courses from Japanese Universities and Public Institutions: OCW from Kyoto, Tokyo, Nagoya, Tsukuba, Hokkaido and other Japanese universities, JMOOC, and the Open University of Japan.
+- 2. MOOCs and Open University Courses Worldwide: MIT OpenCourseWare, CMU, NPTEL, SWAYAM, Khan Academy, Coursera, edX, Saylor Academy, OpenLearn, Open Yale Courses, OSSU, freeCodeCamp, 42, and more.
+- 3. Open Textbooks and Specialist Books: OpenStax, LibreTexts, Open Textbook Library, DOAB/OAPEN, the Feynman Lectures, and individual open textbooks including Virginia Tech's Introduction to Earth Science.
+- 4. High-Quality Mathematics and Physics Materials by Individuals and Groups: Feynman Messenger Lectures, 3Blue1Brown, Paul's Online Math Notes, Mathigon, GeoGebra, and Japanese materials.
+- 5. Reading Papers and Academic Literature: arXiv, Semantic Scholar, Google Scholar, Connected Papers, Elicit, CORE, OpenAlex, Stanford Encyclopedia of Philosophy, Project Gutenberg, Aozora Bunko, and the National Diet Library Digital Collections.
+- 6. Tools for Managing Papers and Reading Them in Translation: Zotero, DeepL, Immersive Translate, Google Translate, and AI chat as reading support.
+- 7. Building Your Own Knowledge Base with NotebookLM and Similar Tools: NotebookLM and the open-source Open Notebook.
+- 8. By Field: Economics, History, Languages, Medicine, Law, Art, and More: CORE Econ, MRU, Econlib, Perseus, World History Encyclopedia, language-learning resources, MSD Manuals, OpenWHO, StatPearls, e-Gov, Smarthistory, Wikiversity/Wikibooks, TED, and more.
+- 9. Public MOOCs around the World: Publicly run MOOC platforms by country and region.
+- 10. Access to Libraries and Their Collections: Using public and university libraries and electronic libraries.
+- 11. Guidelines for Use: Editorial policy and how to choose resources from this index.
+- 12. Making Your Own Learning Materials with Muse: A worked approach, with an example prompt, for turning an open course into personal study material in your own language, respecting the source licence.
