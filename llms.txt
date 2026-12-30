@@ -20,7 +20,7 @@ Section headings of the full index, in order. Use them to decide which part of t
 
 - 1. Open Courses from Japanese Universities and Public Institutions: OCW from Kyoto, Tokyo, Nagoya, Tsukuba, Hokkaido and other Japanese universities, JMOOC, and the Open University of Japan.
 - 2. MOOCs and Open University Courses Worldwide: MIT OpenCourseWare, CMU, NPTEL, SWAYAM, Khan Academy, Coursera, edX, Saylor Academy, OpenLearn, Open Yale Courses, OSSU, freeCodeCamp, 42, and more.
-- 3. Open Textbooks and Specialist Books: OpenStax, LibreTexts, Open Textbook Library, DOAB/OAPEN, the Feynman Lectures, and individual open textbooks including Virginia Tech's Introduction to Earth Science.
+- 3. Open Textbooks and Specialist Books: OpenStax, LibreTexts, Open Textbook Library, DOAB/OAPEN, the Feynman Lectures, and individual open textbooks including Virginia Tech's Introduction to Earth Science and Tianhua Chen's The Little Book of Generative AI Foundations (arXiv preprint; free to read, but substantial reproduction, adaptation, redistribution, or derivative teaching resources require the author's permission).
 - 4. High-Quality Mathematics and Physics Materials by Individuals and Groups: Feynman Messenger Lectures, 3Blue1Brown, Paul's Online Math Notes, Mathigon, GeoGebra, and Japanese materials.
 - 5. Reading Papers and Academic Literature: arXiv, Semantic Scholar, Google Scholar, Connected Papers, Elicit, CORE, OpenAlex, Stanford Encyclopedia of Philosophy, Project Gutenberg, Aozora Bunko, and the National Diet Library Digital Collections.
 - 6. Tools for Managing Papers and Reading Them in Translation: Zotero, DeepL, Immersive Translate, Google Translate, and AI chat as reading support.

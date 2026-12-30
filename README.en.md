@@ -5,7 +5,7 @@ This is a guide to learning materials and tools for an age in which, even withou
 
 Policy: breadth takes priority over depth. Because thinking crosses fields, this index collects economics, history, languages, medicine, law, and the arts at the same density as mathematics and computer science, rather than mathematics and CS alone. Strongly specialised entries are kept, clearly marked "For advanced learners and specialists." Even beginners can gain a sense of direction from encountering specialist books and papers. The premise is a person who can study independently. AI is a tool for self-study, not a substitute for self-study itself.
 
-Latest version: v2.11 (updated 2026-12-29). A detailed revision history is at the end. A guide for AI agents is in [llms.txt](llms.txt).
+Latest version: v2.12 (updated 2026-12-31). A detailed revision history is at the end. A guide for AI agents is in [llms.txt](llms.txt).
 
 - Legend: [Language] Japanese / English (using AI translation alongside English materials is a practical option). [Cost] Free = the core is usable with no registration or with free registration; Partially paid = charges apply for things such as certificates of completion or full functionality. As a rough guide to the intended audience, tags such as [Beginner and up], [Intermediate and up], and [For advanced learners and specialists] may be added.
 
@@ -198,6 +198,11 @@ Latest version: v2.11 (updated 2026-12-29). A detailed revision history is at th
 - URL: https://doi.org/10.21061/introearthscience2e
 - Description: An open textbook introducing Earth science from Virginia Tech (second edition, 2025, by Laura Neser). Intended for a first-year university course, it covers plate tectonics, minerals, igneous processes and volcanoes, weathering, erosion and sedimentary rocks, metamorphic rocks, geologic time, Earth history, earthquakes, meteorology, global climate change, energy and mineral resources, and the origin of the universe and our Solar System. Each chapter includes figures and self-test questions.
 - How to use: [Language] English [Cost] Free. The web edition (Pressbooks) can be read without registration, and PDF and EPUB editions can be downloaded. Licensed CC BY-NC-SA 4.0 (attribution, non-commercial, share-alike). [Beginner and up]
+
+### The Little Book of Generative AI Foundations
+- URL: https://arxiv.org/abs/2605.29713
+- Description: An intuitive mathematical primer on generative AI by Tianhua Chen (University of Huddersfield), published as a preprint. It follows a single path through latent variables, likelihoods, variational bounds, invertible transformations, stochastic noising, score fields, adversarial comparison, and energy landscapes — from PCA and autoencoders through probabilistic PCA and VAEs to diffusion/score models, normalising flows and autoregressive models, and GANs, Wasserstein, and energy-based models. Compact mathematical foundations for generative AI are scarce, which makes this valuable.
+- How to use: [Language] English [Cost] Free to read. The PDF can be viewed and downloaded from arXiv without registration. Note the reuse terms: scholarly reading, citation, and study are welcome, but substantial reproduction, adaptation, redistribution, or derivative teaching resources require the author's permission unless an exception or licence applies. Check with the author before making a translation or adapted material. [Intermediate to advanced / specialists]
 
 ---
 
@@ -602,4 +607,5 @@ At first, make only the overall table of contents and the first lesson, and proc
 - v2.8: 2026-11-22. Added a note to CS50 in the edX entry on the material's license (CC BY-NC-SA 4.0; teachers can adopt and modify it for their own classes) (confirmed on the same day on the official license page).
 - v2.9: 2026-12-09. Added Feynman's "What is Science?" (the full text of his 1966 NSTA lecture) (confirmed to exist on the same day on archive.org).
 - v2.10: 2026-12-19. Added CMU's "Graphical Causal Models" and an example prompt for making personal learning materials in your native language with Muse.
+- v2.12: 2026-12-31. Added Tianhua Chen, "The Little Book of Generative AI Foundations" (mathematical foundations of generative AI, arXiv preprint), noting the reuse terms (substantial reproduction, adaptation, redistribution, or derivative teaching resources require the author's permission).
 - v2.11: 2026-12-29. Added Virginia Tech's "Introduction to Earth Science," second edition (an open Earth science textbook, CC BY-NC-SA 4.0), and added llms.txt, a guide for AI agents (existence and licence confirmed on the distributor's page on the same day).
